@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Private, nonindexable preview. Every HTML page also declares noindex,follow.
+# Switch config/seo.json mode to "production" and indexable to true to emit sitemap.xml.

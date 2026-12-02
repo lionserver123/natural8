@@ -1,0 +1,42 @@
+# Cloudflare Pages / Netlify rewrite rules for Natural8 zh-TW production URL hierarchy
+# Deploy `dist/` as the static publish directory.
+/zh-TW                                                     /index.html                                           200
+/zh-TW/                                                    /index.html                                           200
+/zh-TW/getting-started                                     /getting-started.html                                 200
+/zh-TW/download                                            /download.html                                        200
+/zh-TW/promotions                                          /promotions.html                                      200
+/zh-TW/promotions/first-deposit-bonus                      /first-deposit-bonus.html                             200
+/zh-TW/promotions/honeymoon-for-newcomers                  /honeymoon-for-newcomers.html                         200
+/zh-TW/poker                                               /poker.html                                           200
+/zh-TW/poker/tournaments                                   /tournaments.html                                     200
+/zh-TW/tournaments                                         /tournaments.html                                     200
+/zh-TW/casino                                              /casino.html                                          200
+/zh-TW/casino/live-dealer                                  /live-dealer.html                                     200
+/zh-TW/casino/slots                                        /slots.html                                           200
+/zh-TW/casino/baccarat                                     /baccarat.html                                        200
+/zh-TW/casino/blackjack                                    /blackjack.html                                       200
+/zh-TW/casino/roulette                                     /roulette.html                                        200
+/zh-TW/ambassadors                                         /ambassadors.html                                     200
+/zh-TW/ambassadors/friends-of-natural8                     /friends-of-natural8.html                             200
+/zh-TW/ambassadors/charlie-chiu                            /ambassador-charlie-chiu.html                         200
+/zh-TW/ambassadors/eric-tsai                               /ambassador-eric-tsai.html                            200
+/zh-TW/ambassadors/fan-chih-wei                            /ambassador-fan-chih-wei.html                         200
+/zh-TW/ambassadors/kannapong-thanarattrakul                /ambassador-kannapong-thanarattrakul.html             200
+/zh-TW/ambassadors/kitty-kuo                               /ambassador-kitty-kuo.html                            200
+/zh-TW/ambassadors/lee-wai-kiat                            /ambassador-lee-wai-kiat.html                         200
+/zh-TW/ambassadors/sparrow-cheung                          /ambassador-sparrow-cheung.html                       200
+/zh-TW/ambassadors/thaiha                                  /ambassador-thaiha.html                               200
+/zh-TW/ambassadors/win-poker-couple                        /ambassador-win-poker-couple.html                     200
+/zh-TW/blog                                                /blog.html                                            200
+/zh-TW/blog/journey-to-apt-jeju-apt-championship-2026      /blog-road-to-apt-jeju-and-apt-championship-2026.html 200
+/zh-TW/blog/apt-online-2026                                /blog-apt-online-2026.html                            200
+/zh-TW/blog/mystery-bounty-poker-strategy-early-game       /blog-mystery-bounty-poker-strategy.html              200
+/zh-TW/blog/river-block-bet                                /blog-river-block-bet-in-poker.html                   200
+/zh-TW/blog/guide-to-texas-holdem-rules                    /blog-guide-to-texas-holdem-rules.html                200
+/zh-TW/blog/how-to-play-short-deck-poker                   /blog-how-to-play-short-deck-poker.html               200
+/zh-TW/blog/how-to-play-omaha-poker                        /blog-how-to-play-omaha-poker.html                    200
+/zh-TW/blog/dan-bilzerian-his-poker-career-and-more        /blog-dan-bilzerian-career-and-more.html              200
+/zh-TW/blog/daniel-negreanu-from-prodigy-to-poker-legend   /blog-daniel-negreanu-poker-legend.html               200
+
+# Canonical 301: index.html -> /
+/index.html                                                /                                                     301
