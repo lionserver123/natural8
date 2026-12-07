@@ -1,3 +1,9 @@
 /* This page reuses the observed homepage component; original inner-page layout is pending. */
 .ambassadors-page-intro{padding-top:32px;padding-bottom:32px}.ambassadors-page-intro h1{font-size:48px;line-height:52px;white-space:normal;letter-spacing:0}.ambassadors-page-intro p.ambassadors-snapshot-note{font-size:13px;line-height:20px;color:#a69aac}.ambassadors-page .ambassadors-section{padding-top:32px}.ambassadors-page .ambassador-more{display:inline-flex;align-items:center;gap:8px}.ambassador-profile-detail h2{font-size:30px;line-height:38px}.ambassador-profile-detail p.profile-detail-note{font-size:13px;line-height:20px;color:#a69aac;border-top:1px solid #3c3044;padding-top:20px}.ambassador-choice{scroll-margin-top:110px}.ambassador-profile-detail{scroll-margin-top:110px}
-@media(max-width:767px){.ambassadors-page-intro h1{font-size:32px;line-height:40px;margin-left:0}.ambassadors-page-intro .page-breadcrumb{margin-bottom:40px}.ambassadors-page .ambassadors-section{padding-top:16px}.ambassador-profile-detail h2{font-size:28px;line-height:34px}}
+@media(max-width:767px){.ambassadors-page-intro h1{font-size:clamp(26px,7.2vw,32px);line-height:1.3;margin-left:0;overflow-wrap:break-word}.ambassadors-page-intro .page-breadcrumb{margin-bottom:40px}.ambassadors-page .ambassadors-section{padding-top:16px}.ambassador-profile-detail h2{font-size:28px;line-height:34px;overflow-wrap:break-word}}
+/* v1203 profile-directory grid on ambassadors.html */
+.profile-directory{padding-top:48px}
+.profile-directory nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.profile-directory a{display:block;min-width:0;padding:16px;border:1px solid #33293b;border-radius:8px;background:#131316cc;color:#d4d4d8;font-size:16px;line-height:24px;overflow-wrap:anywhere;transition:border-color .2s,color .2s}
+.profile-directory a:hover,.profile-directory a:focus-visible{color:#fff;border-color:#e79432;outline-offset:3px}
+@media(max-width:767px){.profile-directory{padding-top:32px}.profile-directory nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.profile-directory a{padding:12px;font-size:14px;line-height:22px}}

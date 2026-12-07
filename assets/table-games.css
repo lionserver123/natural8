@@ -5,3 +5,4 @@
 /* Anchor parity for table game cards */
 .table-game-cards a{display:block;border-radius:inherit;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s}
 .table-game-cards a:hover{transform:translateY(-3px)}
+.table-game-hero h1,.table-game-catalog>h3,.table-game-rules>h3{overflow-wrap:break-word}

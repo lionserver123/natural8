@@ -4,4 +4,8 @@
 @media(prefers-reduced-motion:reduce){.casino-game-grid :is(button,a){transition:none}.casino-game-grid :is(button,a):hover{transform:none}}
 /* v1201-anchor-parity */
 /* Anchor parity for casino promo links */
-.casino-promo-stack a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:inherit;cursor:pointer}
+.casino-promo-stack a{display:block;width:100%;text-align:center;text-decoration:none;color:inherit;cursor:pointer}
+.casino-bonus>.casino-text-link{display:inline-flex;align-items:center;justify-content:center;color:#fff;text-decoration:none}
+.casino-breadcrumb{flex-wrap:wrap;gap:10px 16px}
+.casino-hero h1,.casino-section>h2,.casino-section h3{overflow-wrap:break-word}
+@media(max-width:767px){.casino-hero h1{font-size:clamp(24px,7vw,32px);line-height:1.3}}

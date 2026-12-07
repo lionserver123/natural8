@@ -19,3 +19,11 @@ a.poker-game-tile,a.catalog-card,a.tournament-poster,a.reward-option,a.catalog-m
 .tz-promo-card>img.tz-promo-banner{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:10px}
 .promo-period-tag{display:inline-flex;align-items:center;padding:3px 10px;margin-top:16px;border-radius:999px;background:#261333;border:1px solid #d746ad66;color:#f0abfc;font-size:12px;line-height:18px;font-weight:600}
 .tz-promo-card .catalog-card-copy>strong{margin-top:10px}
+/* v1203 responsive fixes */
+.ocean-content .catalog-more{display:inline-flex;align-items:center;justify-content:center}
+.catalog-page h1,.catalog-page h2,.catalog-page h3{overflow-wrap:break-word}
+@media(max-width:767px){
+  .catalog-hero h1{font-size:clamp(26px,7.2vw,34px);line-height:1.32}
+  .tournament-hero-background{object-fit:cover;object-position:center}
+  .tournament-catalog-hero h1{font-size:clamp(26px,7.2vw,34px);line-height:1.32;max-width:100%;padding:0 20px}
+}

@@ -20,3 +20,16 @@
 a.download-primary,a.download-secondary,a.bonus-ticket{text-decoration:none;cursor:pointer}
 .platform-options a{color:#ec4899;font-weight:600;text-decoration:underline;margin-left:6px}
 .platform-options a:hover{color:#fff}
+/* v1203 responsive fixes */
+.page-breadcrumb{flex-wrap:wrap;gap:8px 16px}
+.page-container h1,.page-container h2,.page-container h3{overflow-wrap:break-word}
+@media(max-width:767px){
+  .getting-title{font-size:clamp(26px,7.2vw,34px);line-height:1.3}
+  .getting-title>span:first-child{margin-left:16px}
+  .getting-title>span:last-child{margin-left:32px}
+  .bonus-ticket{width:calc(100% - 28px)}
+  .bonus-ticket.first{transform:translateX(20px) rotate(2deg);font-size:22px;line-height:1.35}
+  .bonus-ticket.second{transform:translateX(10px) rotate(-1.5deg);font-size:20px;line-height:1.35}
+  .download-buttons{flex-wrap:wrap}
+  .download-primary{white-space:normal;flex:1 1 200px}
+}

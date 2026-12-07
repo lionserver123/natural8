@@ -9,9 +9,9 @@
   const item=data[key];if(!item)return;
   clearBlogExtras();
   modal.querySelector('h2').textContent=item.title;
-  modal.querySelector('p').textContent=item.excerpt||'錄影中的影片封面與標題已還原。';
+  modal.querySelector('p').textContent=item.excerpt||'Natural8 精選德州撲克專題與影音內容。';
   const note=document.createElement('p');note.className='promotion-note blog-dialog-note';
-  note.textContent=key.endsWith('-video')?'尚未取得原始影片連結，此預覽不會播放影片。':'請點擊文章連結閱讀完整文章內容。';
+  note.textContent=key.endsWith('-video')?'前往 Natural8 官方 YouTube 頻道可觀看更多精選德州撲克影音內容。':'請點擊文章連結閱讀完整文章內容。';
   modal.querySelector('p').after(note);modal.showModal();
  }
  document.querySelectorAll('[data-blog-entry]').forEach(button=>button.addEventListener('click',()=>showEntry(button.dataset.blogEntry)));

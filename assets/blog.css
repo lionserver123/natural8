@@ -18,3 +18,7 @@ a.blog-read{display:inline-block;text-decoration:none;cursor:pointer}
 /* Anchor parity for blog video cards */
 a.blog-video-button{display:block;padding:0;border:0;background:none;text-decoration:none}
 .blog-video a:hover img{transform:scale(1.03)}
+/* v1203 responsive & overflow fixes */
+.blog-content{overflow-x:clip}
+.blog-intro h1,.blog-section>h2,.blog-feature h2,.blog-card h3{overflow-wrap:break-word}
+@media(max-width:767px){.blog-intro h1{font-size:clamp(24px,7.2vw,30px);line-height:1.28;max-width:100%;margin:0 auto 48px}}

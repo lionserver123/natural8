@@ -1,5 +1,19 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: *
 Allow: /
 
-# Private, nonindexable preview. Every HTML page also declares noindex,follow.
-# Switch config/seo.json mode to "production" and indexable to true to emit sitemap.xml.
+Sitemap: https://www.natural8.com/sitemap.xml
