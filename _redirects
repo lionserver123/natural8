@@ -1,112 +1,122 @@
-# Cloudflare Pages / Netlify rewrite rules for Natural8 zh-TW production URL hierarchy (all 89 content pages)
-# Deploy `natural8-release-v1205/` (or `natural8 V1205/dist/`) as the static publish directory.
-/zh-TW                                                     /index.html                                           200
-/zh-TW/                                                    /index.html                                           200
-/zh-TW/getting-started                                     /getting-started.html                                 200
-/zh-TW/download                                            /download.html                                        200
-/zh-TW/poker-terms-definitions                             /poker-terms-definitions.html                         200
-/zh-TW/deposit-withdrawal                                  /deposit-withdrawal.html                              200
-/zh-TW/account-verification                                /account-verification.html                            200
-/zh-TW/security-and-fairness                               /security-and-fairness.html                           200
-/zh-TW/about                                               /about.html                                           200
-/zh-TW/terms-and-privacy                                   /terms-and-privacy.html                               200
-/zh-TW/contact                                             /contact.html                                         200
-/zh-TW/faq                                                 /faq.html                                             200
+# Cloudflare Pages / Netlify rewrite rules for Natural8 zh-TW production URL hierarchy (all 98 content pages)
+# Deploy `natural8-release-v1211/` (or `natural8 V1211/dist/`) as the static publish directory.
+/zh-TW                                                     /index.html                                                    200
+/zh-TW/                                                    /index.html                                                    200
+/zh-TW/getting-started                                     /guides/getting-started.html                                   200
+/zh-TW/poker-terms-definitions                             /guides/poker-terms-definitions.html                           200
+/zh-TW/deposit-withdrawal                                  /guides/deposit-withdrawal.html                                200
+/zh-TW/account-verification                                /guides/account-verification.html                              200
+/zh-TW/security-and-fairness                               /guides/security-and-fairness.html                             200
+/zh-TW/about                                               /guides/about.html                                             200
+/zh-TW/terms-and-privacy                                   /guides/terms-and-privacy.html                                 200
+/zh-TW/contact                                             /guides/contact.html                                           200
+/zh-TW/faq                                                 /guides/faq.html                                               200
 
 # Promotions Hub + Spokes
-/zh-TW/promotions                                          /promotions.html                                      200
-/zh-TW/promotions/first-deposit-bonus                      /first-deposit-bonus.html                             200
-/zh-TW/promotions/honeymoon-for-newcomers                  /honeymoon-for-newcomers.html                         200
-/zh-TW/promotions/ocean-rewards                            /promo-ocean-rewards.html                             200
-/zh-TW/promotions/poker-leaderboards                       /promo-poker-leaderboards.html                        200
-/zh-TW/promotions/thanksgg-flipout                         /promo-thanksgg-flipout.html                          200
-/zh-TW/promotions/bad-beat-jackpot                         /promo-bad-beat-jackpot.html                          200
-/zh-TW/promotions/all-in-fortune                           /promo-all-in-fortune.html                            200
-/zh-TW/promotions/livestream-hub                           /promo-livestream-hub.html                            200
+/zh-TW/promotions                                          /promotions/promotions.html                                    200
+/zh-TW/promotions/first-deposit-bonus                      /promotions/first-deposit-bonus.html                           200
+/zh-TW/promotions/honeymoon-for-newcomers                  /promotions/honeymoon-for-newcomers.html                       200
+/zh-TW/promotions/ocean-rewards                            /promotions/promo-ocean-rewards.html                           200
+/zh-TW/promotions/poker-leaderboards                       /promotions/promo-poker-leaderboards.html                      200
+/zh-TW/promotions/thanksgg-flipout                         /promotions/promo-thanksgg-flipout.html                        200
+/zh-TW/promotions/bad-beat-jackpot                         /promotions/promo-bad-beat-jackpot.html                        200
+/zh-TW/promotions/all-in-fortune                           /promotions/promo-all-in-fortune.html                          200
+/zh-TW/promotions/livestream-hub                           /promotions/promo-livestream-hub.html                          200
 
 # Poker Hub + 9 Games
-/zh-TW/poker                                               /poker.html                                           200
-/zh-TW/poker/texas-holdem                                  /poker-texas-holdem.html                              200
-/zh-TW/poker/omaha                                         /poker-omaha.html                                     200
-/zh-TW/poker/short-deck                                    /poker-short-deck.html                                200
-/zh-TW/poker/rush-and-cash                                 /poker-rush-and-cash.html                             200
-/zh-TW/poker/all-in-or-fold                                /poker-all-in-or-fold.html                            200
-/zh-TW/poker/spin-and-gold                                 /poker-spin-and-gold.html                             200
-/zh-TW/poker/flip-and-go                                   /poker-flip-and-go.html                               200
-/zh-TW/poker/mystery-battle-royale                         /poker-mystery-battle-royale.html                     200
-/zh-TW/poker/mystery-bounty                                /poker-mystery-bounty.html                            200
+/zh-TW/poker                                               /poker/poker.html                                              200
+/zh-TW/poker/texas-holdem                                  /poker/poker-texas-holdem.html                                 200
+/zh-TW/poker/omaha                                         /poker/poker-omaha.html                                        200
+/zh-TW/poker/short-deck                                    /poker/poker-short-deck.html                                   200
+/zh-TW/poker/rush-and-cash                                 /poker/poker-rush-and-cash.html                                200
+/zh-TW/poker/all-in-or-fold                                /poker/poker-all-in-or-fold.html                               200
+/zh-TW/poker/spin-and-gold                                 /poker/poker-spin-and-gold.html                                200
+/zh-TW/poker/flip-and-go                                   /poker/poker-flip-and-go.html                                  200
+/zh-TW/poker/mystery-battle-royale                         /poker/poker-mystery-battle-royale.html                        200
+/zh-TW/poker/mystery-bounty                                /poker/poker-mystery-bounty.html                               200
 
 # Poker Features & Tools (12)
-/zh-TW/poker/features                                      /features.html                                        200
-/zh-TW/poker/features/pokercraft                           /feature-pokercraft.html                              200
-/zh-TW/poker/features/smart-hud                            /feature-smart-hud.html                               200
-/zh-TW/poker/features/smart-betting                        /feature-smart-betting.html                           200
-/zh-TW/poker/poker-odds-calculator                         /poker-odds-calculator.html                           200
-/zh-TW/poker/pot-odds-calculator                           /pot-odds-calculator.html                             200
-/zh-TW/poker/features/time-bank-card                       /feature-time-bank-card.html                          200
-/zh-TW/poker/features/ev-cashout                           /feature-ev-cashout.html                              200
-/zh-TW/poker/features/card-squeeze                         /feature-card-squeeze.html                            200
-/zh-TW/poker/features/snapcam                              /feature-snapcam.html                                 200
-/zh-TW/poker/features/bubble-protection                    /feature-bubble-protection.html                       200
-/zh-TW/poker/features/tournament-staking                   /feature-tournament-staking.html                      200
-/zh-TW/poker/features/prop-bet                             /feature-prop-bet.html                                200
+/zh-TW/poker/features                                      /poker/features.html                                           200
+/zh-TW/poker/features/pokercraft                           /poker/feature-pokercraft.html                                 200
+/zh-TW/poker/features/smart-hud                            /poker/feature-smart-hud.html                                  200
+/zh-TW/poker/features/smart-betting                        /poker/feature-smart-betting.html                              200
+/zh-TW/poker/poker-odds-calculator                         /poker/poker-odds-calculator.html                              200
+/zh-TW/poker/pot-odds-calculator                           /poker/pot-odds-calculator.html                                200
+/zh-TW/poker/features/time-bank-card                       /poker/feature-time-bank-card.html                             200
+/zh-TW/poker/features/ev-cashout                           /poker/feature-ev-cashout.html                                 200
+/zh-TW/poker/features/card-squeeze                         /poker/feature-card-squeeze.html                               200
+/zh-TW/poker/features/snapcam                              /poker/feature-snapcam.html                                    200
+/zh-TW/poker/features/bubble-protection                    /poker/feature-bubble-protection.html                          200
+/zh-TW/poker/features/tournament-staking                   /poker/feature-tournament-staking.html                         200
+/zh-TW/poker/features/prop-bet                             /poker/feature-prop-bet.html                                   200
 
 # Tournaments Hub + 13 Series
-/zh-TW/poker/tournaments                                   /tournaments.html                                     200
-/zh-TW/tournaments                                         /tournaments.html                                     200
-/zh-TW/poker/tournaments/daily-guarantees                  /tournament-daily-guarantees.html                     200
-/zh-TW/poker/tournaments/high-rollers                      /tournament-high-rollers.html                         200
-/zh-TW/poker/tournaments/bounty-hunters                    /tournament-bounty-hunters.html                       200
-/zh-TW/poker/tournaments/chinese-zodiac                    /tournament-chinese-zodiac.html                       200
-/zh-TW/poker/tournaments/omaholic                          /tournament-omaholic.html                             200
-/zh-TW/poker/tournaments/t-dollar-builder                  /tournament-tdollar-builder.html                      200
-/zh-TW/poker/tournaments/satellites                        /tournament-satellites.html                           200
-/zh-TW/poker/tournaments/freerolls                         /tournament-freerolls.html                            200
-/zh-TW/poker/tournaments/taiwan-exclusive                  /tournament-taiwan-exclusive.html                     200
-/zh-TW/poker/tournaments/the-weekender                     /tournament-the-weekender.html                        200
-/zh-TW/poker/tournaments/ggmasters                         /tournament-ggmasters.html                            200
-/zh-TW/poker/tournaments/ggmillions                        /tournament-ggmillions.html                           200
-/zh-TW/poker/tournaments/wsop-express                      /tournament-wsop-express.html                         200
+/zh-TW/poker/tournaments                                   /tournaments/tournaments.html                                  200
+/zh-TW/tournaments                                         /tournaments/tournaments.html                                  200
+/zh-TW/poker/tournaments/daily-guarantees                  /tournaments/tournament-daily-guarantees.html                  200
+/zh-TW/poker/tournaments/high-rollers                      /tournaments/tournament-high-rollers.html                      200
+/zh-TW/poker/tournaments/bounty-hunters                    /tournaments/tournament-bounty-hunters.html                    200
+/zh-TW/poker/tournaments/chinese-zodiac                    /tournaments/tournament-chinese-zodiac.html                    200
+/zh-TW/poker/tournaments/omaholic                          /tournaments/tournament-omaholic.html                          200
+/zh-TW/poker/tournaments/t-dollar-builder                  /tournaments/tournament-tdollar-builder.html                   200
+/zh-TW/poker/tournaments/satellites                        /tournaments/tournament-satellites.html                        200
+/zh-TW/poker/tournaments/freerolls                         /tournaments/tournament-freerolls.html                         200
+/zh-TW/poker/tournaments/taiwan-exclusive                  /tournaments/tournament-taiwan-exclusive.html                  200
+/zh-TW/poker/tournaments/the-weekender                     /tournaments/tournament-the-weekender.html                     200
+/zh-TW/poker/tournaments/ggmasters                         /tournaments/tournament-ggmasters.html                         200
+/zh-TW/poker/tournaments/ggmillions                        /tournaments/tournament-ggmillions.html                        200
+/zh-TW/poker/tournaments/wsop-express                      /tournaments/tournament-wsop-express.html                      200
 
 # Casino & Table Games
-/zh-TW/casino                                              /casino.html                                          200
-/zh-TW/casino/live-dealer                                  /live-dealer.html                                     200
-/zh-TW/casino/slots                                        /slots.html                                           200
-/zh-TW/casino/baccarat                                     /baccarat.html                                        200
-/zh-TW/casino/blackjack                                    /blackjack.html                                       200
-/zh-TW/casino/roulette                                     /roulette.html                                        200
+/zh-TW/casino                                              /casino/casino.html                                            200
+/zh-TW/casino/live-dealer                                  /casino/live-dealer.html                                       200
+/zh-TW/casino/slots                                        /casino/slots.html                                             200
+/zh-TW/casino/baccarat                                     /casino/baccarat.html                                          200
+/zh-TW/casino/blackjack                                    /casino/blackjack.html                                         200
+/zh-TW/casino/roulette                                     /casino/roulette.html                                          200
 
 # Ambassadors & Team Hot
-/zh-TW/team-hot                                            /ambassadors.html                                     200
-/zh-TW/ambassadors                                         /ambassadors.html                                     200
-/zh-TW/friends-of-natural8                                 /friends-of-natural8.html                             200
-/zh-TW/ambassadors/friends-of-natural8                     /friends-of-natural8.html                             200
-/zh-TW/team-hot/charlie-chiu                               /ambassador-charlie-chiu.html                         200
-/zh-TW/team-hot/eric-tsai                                  /ambassador-eric-tsai.html                            200
-/zh-TW/team-hot/fan-chih-wei                               /ambassador-fan-chih-wei.html                         200
-/zh-TW/team-hot/kannapong-thanarattrakul                   /ambassador-kannapong-thanarattrakul.html             200
-/zh-TW/team-hot/kitty-kuo                                  /ambassador-kitty-kuo.html                            200
-/zh-TW/team-hot/lee-wai-kiat                               /ambassador-lee-wai-kiat.html                         200
-/zh-TW/team-hot/sparrow-cheung                             /ambassador-sparrow-cheung.html                       200
-/zh-TW/team-hot/thaiha                                     /ambassador-thaiha.html                               200
-/zh-TW/team-hot/win-poker-couple                           /ambassador-win-poker-couple.html                     200
+/zh-TW/team-hot                                            /ambassadors/ambassadors.html                                  200
+/zh-TW/ambassadors                                         /ambassadors/ambassadors.html                                  200
+/zh-TW/friends-of-natural8                                 /ambassadors/friends-of-natural8.html                          200
+/zh-TW/ambassadors/friends-of-natural8                     /ambassadors/friends-of-natural8.html                          200
+/zh-TW/team-hot/charlie-chiu                               /ambassadors/ambassador-charlie-chiu.html                      200
+/zh-TW/team-hot/eric-tsai                                  /ambassadors/ambassador-eric-tsai.html                         200
+/zh-TW/team-hot/fan-chih-wei                               /ambassadors/ambassador-fan-chih-wei.html                      200
+/zh-TW/team-hot/kannapong-thanarattrakul                   /ambassadors/ambassador-kannapong-thanarattrakul.html          200
+/zh-TW/team-hot/kitty-kuo                                  /ambassadors/ambassador-kitty-kuo.html                         200
+/zh-TW/team-hot/lee-wai-kiat                               /ambassadors/ambassador-lee-wai-kiat.html                      200
+/zh-TW/team-hot/sparrow-cheung                             /ambassadors/ambassador-sparrow-cheung.html                    200
+/zh-TW/team-hot/thaiha                                     /ambassadors/ambassador-thaiha.html                            200
+/zh-TW/team-hot/win-poker-couple                           /ambassadors/ambassador-win-poker-couple.html                  200
 
-# Blog Hub + 14 Articles
-/zh-TW/blog                                                /blog.html                                            200
-/zh-TW/blog/journey-to-apt-jeju-apt-championship-2026      /blog-road-to-apt-jeju-and-apt-championship-2026.html 200
-/zh-TW/blog/apt-online-2026                                /blog-apt-online-2026.html                            200
-/zh-TW/blog/mystery-bounty-poker-strategy-early-game       /blog-mystery-bounty-poker-strategy.html              200
-/zh-TW/blog/river-block-bet                                /blog-river-block-bet-in-poker.html                   200
-/zh-TW/blog/guide-to-texas-holdem-rules                    /blog-guide-to-texas-holdem-rules.html                200
-/zh-TW/blog/how-to-play-short-deck-poker                   /blog-how-to-play-short-deck-poker.html               200
-/zh-TW/blog/how-to-play-omaha-poker                        /blog-how-to-play-omaha-poker.html                    200
-/zh-TW/blog/dan-bilzerian-his-poker-career-and-more        /blog-dan-bilzerian-career-and-more.html              200
-/zh-TW/blog/daniel-negreanu                                /blog-daniel-negreanu-poker-legend.html               200
-/zh-TW/blog/texas-holdem-hand-rankings                     /blog-texas-holdem-hand-rankings.html                 200
-/zh-TW/blog/texas-holdem-starting-hands-chart              /blog-texas-holdem-starting-hands-chart.html          200
-/zh-TW/blog/texas-holdem-positions-guide                   /blog-texas-holdem-positions-guide.html               200
-/zh-TW/blog/natural8-rake-and-ocean-rewards-guide          /blog-natural8-rake-and-ocean-rewards-guide.html      200
-/zh-TW/blog/natural8-taiwan-deposit-withdrawal-guide       /blog-natural8-taiwan-deposit-withdrawal-guide.html   200
+# Blog Hub + 24 Articles
+/zh-TW/blog                                                /blog/blog.html                                                200
+/zh-TW/blog/journey-to-apt-jeju-apt-championship-2026      /blog/blog-road-to-apt-jeju-and-apt-championship-2026.html     200
+/zh-TW/blog/apt-online-2026                                /blog/blog-apt-online-2026.html                                200
+/zh-TW/blog/mystery-bounty-poker-strategy-early-game       /blog/blog-mystery-bounty-poker-strategy.html                  200
+/zh-TW/blog/river-block-bet                                /blog/blog-river-block-bet-in-poker.html                       200
+/zh-TW/blog/guide-to-texas-holdem-rules                    /blog/blog-guide-to-texas-holdem-rules.html                    200
+/zh-TW/blog/how-to-play-short-deck-poker                   /blog/blog-how-to-play-short-deck-poker.html                   200
+/zh-TW/blog/how-to-play-omaha-poker                        /blog/blog-how-to-play-omaha-poker.html                        200
+/zh-TW/blog/dan-bilzerian-his-poker-career-and-more        /blog/blog-dan-bilzerian-career-and-more.html                  200
+/zh-TW/blog/daniel-negreanu                                /blog/blog-daniel-negreanu-poker-legend.html                   200
+/zh-TW/blog/texas-holdem-hand-rankings                     /blog/blog-texas-holdem-hand-rankings.html                     200
+/zh-TW/blog/texas-holdem-starting-hands-chart              /blog/blog-texas-holdem-starting-hands-chart.html              200
+/zh-TW/blog/texas-holdem-positions-guide                   /blog/blog-texas-holdem-positions-guide.html                   200
+/zh-TW/blog/natural8-rake-and-ocean-rewards-guide          /blog/blog-natural8-rake-and-ocean-rewards-guide.html          200
+/zh-TW/blog/natural8-taiwan-deposit-withdrawal-guide       /blog/blog-natural8-taiwan-deposit-withdrawal-guide.html       200
+
+/zh-TW/blog/poker-outs-and-pot-odds-guide                  /blog/blog-poker-outs-and-pot-odds-guide.html                  200
+/zh-TW/blog/poker-cbet-and-double-barrel-strategy          /blog/blog-poker-cbet-and-double-barrel-strategy.html          200
+/zh-TW/blog/flush-draw-semi-bluff-strategy                 /blog/blog-flush-draw-semi-bluff-strategy.html                 200
+/zh-TW/blog/poker-blockers-and-river-value-bet             /blog/blog-poker-blockers-and-river-value-bet.html             200
+/zh-TW/blog/poker-3bet-strategy-and-exploit                /blog/blog-poker-3bet-strategy-and-exploit.html                200
+/zh-TW/blog/cash-games-vs-tournaments-strategy             /blog/blog-cash-games-vs-tournaments-strategy.html             200
+/zh-TW/blog/mtt-bubble-survival-and-icm-guide              /blog/blog-mtt-bubble-survival-and-icm-guide.html              200
+/zh-TW/blog/poker-bankroll-management-guide                /blog/blog-poker-bankroll-management-guide.html                200
+/zh-TW/blog/online-poker-beginner-tips-and-tilt-control    /blog/blog-online-poker-beginner-tips-and-tilt-control.html    200
+/zh-TW/blog/pokercraft-smart-hud-review-guide              /blog/blog-pokercraft-smart-hud-review-guide.html              200
 
 # Canonical 301: index.html -> /
 /index.html                                                /                                                     301

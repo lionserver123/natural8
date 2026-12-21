@@ -35,5 +35,5 @@
    modal.querySelector('p').after(list);modal.showModal();
   });
  }
- document.querySelectorAll('a[href="blog.html"]').forEach(a=>a.setAttribute('aria-current','page'));
+ document.querySelectorAll('a[href$="blog.html"]').forEach(a=>a.setAttribute('aria-current','page'));
 })();

@@ -1,11 +1,11 @@
 (()=>{
  const people=JSON.parse(document.getElementById('ambassadors-data').textContent),choices=[...document.querySelectorAll('[data-ambassador]')];
- const find=s=>document.querySelector(s),asset=s=>'assets/ambassadors/'+s.split('/').pop();
+ const find=s=>document.querySelector(s),rp=document.documentElement.dataset.rootPrefix||'',asset=s=>rp+'assets/ambassadors/'+s.split('/').pop();
  const slugs=people.map(p=>p.url.split('/').pop());let selected=1;
  const flags={'taiwan':'台灣旗幟','vietnam':'越南國旗','thailand':'泰國國旗','hong-kong':'香港區旗'};
  function select(index,updateHash=false){
   if(index<0||index>=people.length)return;selected=index;const p=people[index];
-  const fullPage=find('.profile-detail-link'),slug=p.url.split('/').pop();if(fullPage){fullPage.hidden=!window.N8ProfileRoutes[slug];fullPage.href=window.N8ProfileRoutes[slug]||'ambassadors.html#'+slug}
+  const fullPage=find('.profile-detail-link'),slug=p.url.split('/').pop();if(fullPage){fullPage.hidden=!window.N8ProfileRoutes[slug];fullPage.href=rp+(window.N8ProfileRoutes[slug]||'ambassadors/ambassadors.html#'+slug)}
   for(const [selector,value] of [['.ambassador-name',p.title],['.ambassador-subtitle',p.subtitle],['.ambassador-earnings',p.total_live_earning],['.ambassador-best',p.best_live_cash],['.ambassador-description',p.description],['.profile-detail-name',p.title],['.profile-detail-description',p.description]])find(selector).textContent=value;
   const flag=find('.ambassador-country');flag.src=asset(p.country);flag.alt=Object.entries(flags).find(([key])=>p.country.includes(key))?.[1]||'地區旗幟';
   const portrait=find('.ambassador-portrait');portrait.src=asset(p.img);portrait.alt=p.title;

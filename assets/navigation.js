@@ -1,5 +1,6 @@
 /* Shared navigation controller with on-demand lazy-loaded search index. Native dialog supplies focus containment. */
 (()=>{
+ const rootPrefix=document.documentElement.dataset.rootPrefix||'';
  const mobile=document.querySelector('.mobile-nav'),toggle=document.querySelector('.mobile-toggle');
  const root=mobile.querySelector('.mobile-menu-root'),scroll=mobile.querySelector('.mobile-menu-scroll');
  const rootFooter=mobile.querySelector('.mobile-menu-root-footer'),back=mobile.querySelector('.mobile-menu-back');
@@ -13,7 +14,7 @@
   if(!searchIndexPromise){
    searchIndexPromise=new Promise((resolve,reject)=>{
     const script=document.createElement('script');
-    script.src='assets/search-index.js';
+    script.src=rootPrefix+'assets/search-index.js';
     script.async=true;
     script.onload=()=>{
      if(window.N8SearchIndex)resolve(window.N8SearchIndex);
@@ -43,7 +44,7 @@
   status.textContent=matches.length?'找到 '+matches.length+' 項結果，點選可前往頁面或段落。':'找不到符合的內容，請換個關鍵字。';
   matches.forEach(item=>{
    const li=document.createElement('li'),a=document.createElement('a'),title=document.createElement('strong'),page=document.createElement('span');
-   a.href=item.href;title.textContent=item.title;page.className='search-page-title';page.textContent=item.page;a.append(title,page);
+   a.href=rootPrefix+item.href;title.textContent=item.title;page.className='search-page-title';page.textContent=item.page;a.append(title,page);
    if(item.excerpt){const p=document.createElement('p');p.textContent=item.excerpt;a.append(p)}li.append(a);results.append(li);
   });
  }
@@ -66,7 +67,7 @@
  document.addEventListener('keydown',e=>{if(e.key==='Escape'){const previewDialog=document.querySelector('.preview-dialog');if(previewDialog&&previewDialog.open)return;if(mobile.open){e.preventDefault();closeMobile(true)}else if(!searchPanel.hidden){e.preventDefault();closeSearch(true)}else{closeMega(!document.querySelector('.mega').hidden);const lang=document.querySelector('.language-panel');if(lang)lang.hidden=true}}});
  const desktop=window.matchMedia('(min-width:1101px)');desktop.addEventListener('change',e=>{if(e.matches&&mobile.open)closeMobile()});
  const navSectionMap={
-  'getting-started.html':'入門','download.html':'入門','poker-terms-definitions.html':'入門','deposit-withdrawal.html':'入門','account-verification.html':'入門','security-and-fairness.html':'入門','about.html':'入門','terms-and-privacy.html':'入門','contact.html':'入門','faq.html':'入門',
+  'getting-started.html':'入門','poker-terms-definitions.html':'入門','deposit-withdrawal.html':'入門','account-verification.html':'入門','security-and-fairness.html':'入門','about.html':'入門','terms-and-privacy.html':'入門','contact.html':'入門','faq.html':'入門',
   'promotions.html':'促銷活動','honeymoon-for-newcomers.html':'促銷活動','first-deposit-bonus.html':'促銷活動','promo-ocean-rewards.html':'促銷活動','promo-poker-leaderboards.html':'促銷活動','promo-thanksgg-flipout.html':'促銷活動','promo-bad-beat-jackpot.html':'促銷活動','promo-all-in-fortune.html':'促銷活動','promo-livestream-hub.html':'促銷活動',
   'tournaments.html':'錦標賽','tournament-daily-guarantees.html':'錦標賽','tournament-high-rollers.html':'錦標賽','tournament-bounty-hunters.html':'錦標賽','tournament-chinese-zodiac.html':'錦標賽','tournament-omaholic.html':'錦標賽','tournament-tdollar-builder.html':'錦標賽','tournament-satellites.html':'錦標賽','tournament-freerolls.html':'錦標賽','tournament-taiwan-exclusive.html':'錦標賽','tournament-the-weekender.html':'錦標賽','tournament-ggmasters.html':'錦標賽','tournament-ggmillions.html':'錦標賽','tournament-wsop-express.html':'錦標賽',
   'poker.html':'撲克','poker-texas-holdem.html':'撲克','poker-omaha.html':'撲克','poker-short-deck.html':'撲克','poker-rush-and-cash.html':'撲克','poker-all-in-or-fold.html':'撲克','poker-spin-and-gold.html':'撲克','poker-flip-and-go.html':'撲克','poker-mystery-battle-royale.html':'撲克','poker-mystery-bounty.html':'撲克','features.html':'撲克','feature-pokercraft.html':'撲克','feature-smart-hud.html':'撲克','feature-smart-betting.html':'撲克','poker-odds-calculator.html':'撲克','pot-odds-calculator.html':'撲克','feature-time-bank-card.html':'撲克','feature-ev-cashout.html':'撲克','feature-card-squeeze.html':'撲克','feature-snapcam.html':'撲克','feature-bubble-protection.html':'撲克','feature-tournament-staking.html':'撲克','feature-prop-bet.html':'撲克',
@@ -80,10 +81,10 @@
    const url=new URL(a.getAttribute('href'),location.href),filename=url.pathname.split('/').pop()||'index.html';
    a.removeAttribute('aria-current');if(url.origin===current.origin&&filename===name&&(!url.hash||url.hash===current.hash))a.setAttribute('aria-current',url.hash?'location':'page');
   });
-  const section=navSectionMap[name];
+  const section=name.startsWith('blog-')?'部落格':navSectionMap[name];
   document.querySelectorAll('.desktop-nav [data-menu]').forEach(b=>b.classList.toggle('is-active',b.dataset.menu===section));
   categories.forEach(b=>b.classList.toggle('is-active',b.querySelector('span').textContent===section));
-  document.querySelectorAll('.desktop-nav a[href="blog.html"],.mobile-menu-root a[href="blog.html"]').forEach(a=>a.classList.toggle('is-active',section==='部落格'));
+  document.querySelectorAll('.desktop-nav a[href$="blog.html"],.mobile-menu-root a[href$="blog.html"]').forEach(a=>a.classList.toggle('is-active',section==='部落格'));
  }
  markCurrent();window.addEventListener('hashchange',markCurrent);
  window.N8Navigation={openMobile,closeMobile,toggleSearch,openSearch,closeSearch,ensureSearchIndex};

@@ -204,3 +204,6 @@ a.article-tag-pill:hover{border-color:#d746ad;color:#fff}
  .geo-takeaways-title{font-size:15px}
  .geo-takeaways-list li,.geo-takeaways li{font-size:14.5px;line-height:1.7}
 }
+
+/* v1211 crisp bold emphasis inside article body */
+.article-body strong{color:#fff;font-weight:700}
